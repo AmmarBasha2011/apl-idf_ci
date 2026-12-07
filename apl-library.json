@@ -1,0 +1,20 @@
+{
+  "name": "idf_ci",
+  "package": "idf-ci",
+  "version": "1.0.0",
+  "title": "مكتبة idf_ci — مكتبة idf_ci للغة APL للغة APL",
+  "description": "مكتبة idf_ci للغة APL. كلمات عربية للغة APL تلف حزمة idf_ci.",
+  "entry": "idf_ci_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "idf-ci"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "idf_ci"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-idf_ci"
+}
